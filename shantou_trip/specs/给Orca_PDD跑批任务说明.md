@@ -6,8 +6,9 @@
 
 ## 1. 输入
 
-- **43 张参考图**（文件名 `01_D1_...jpg` ～ `43_D2_...jpg`）在用户通过 Orca 发来的压缩包里（压缩包 `03_graded_分卷_vol01.zip`，单卷 34.6MB，共 43 张）。
-  解压到一个固定目录，例如 `D:\pdd_task\images\`。
+- **43 张参考图**（文件名 `01_D1_...jpg` ～ `43_D2_...jpg`）：已上传 GitHub 仓库 `Shr1mpTop/picgo-images`（public）
+  - 获取：`git clone --depth 1 https://github.com/Shr1mpTop/picgo-images.git`，图在 `shantou_trip/graded/`
+  - 把该目录 43 张 jpg 复制到 `D:\pdd_task\images\`（或改脚本里 `IMAGES_DIR`）。
 - 文件名前两位数字 = 编号（01～43），与下方提示词表一一对应。
 
 ## 2. 环境（已全部就绪，无需下载任何模型）
@@ -103,7 +104,7 @@
 ## 6. 一键脚本 `comfy_pdd_batch.py`（见附件，全文内嵌 43 条提示词，仅用标准库）
 
  Manager Jigu 执行步骤：
-1. 解压用户发来的 `03_graded_分卷_vol01.zip`，把 43 张 jpg 放入 `D:\pdd_task\images\`（或改脚本里 `IMAGES_DIR`）。
+1. clone 上述 GitHub 仓库（或单张 raw 直链下载），把 `shantou_trip/graded/` 的 43 张 jpg 放入 `D:\pdd_task\images\`（或改脚本里 `IMAGES_DIR`）。
 2. 把附件脚本存为 `D:\pdd_task\comfy_pdd_batch.py`。
 3. 确认 ComfyUI 在运行，然后：`python D:\pdd_task\comfy_pdd_batch.py`
 4. 脚本自动：逐张上传 → 排队（串行）→ 轮询结果 → 下载成品到 `D:\pdd_task\outputs\`，命名 `<原文件名>_PDD.png`。

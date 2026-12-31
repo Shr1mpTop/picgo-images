@@ -31,9 +31,10 @@
 
 ## 二、输入材料
 
-1. **照片包**：`潮汕之旅照片包_vol01.zip ~ vol06.zip`（**284 张 jpg** + manifest.json，每卷 ≤50MB）
-   - 文件名 `序号_D1/D2/D3_MMDD_HHMM.jpg`，按拍摄时间排序；manifest.json 含每张的时间/尺寸/编号。
-   - 全部 6 卷需一起解压后合并使用（同一目录 `06_全部照片/`）。
+1. **照片包**（**284 张 jpg** + manifest.json）：已上传 GitHub 仓库 `Shr1mpTop/picgo-images`（public）
+   - 获取：`git clone --depth 1 https://github.com/Shr1mpTop/picgo-images.git`
+   - 照片在 `shantou_trip/all_photos/`，文件名 `序号_D1/D2/D3_MMDD_HHMM.jpg` 按时间排序，manifest 同目录。
+   - 或单张直链：`https://raw.githubusercontent.com/Shr1mpTop/picgo-images/main/shantou_trip/all_photos/<文件名>`
    - 已按用户要求排除 12-30 19:45 ～ 12-31 09:00 时间窗与隐藏照片（隐私），**不要询问这部分内容，不要臆造**。
 2. **行程事实**（已核实，可直接引用）：
 
